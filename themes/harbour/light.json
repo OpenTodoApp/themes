@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/docs/themes/opentodo-theme.schema.json",
+  "opentodoTheme": 1,
+  "id": "harbour-light",
+  "name": "Harbour Light",
+  "author": "OpenTodo contributors",
+  "licence": "CC0-1.0",
+  "kind": "light",
+  "seeds": {
+    "canvas": "#eef2f5",
+    "surface": "#ffffff",
+    "text": "#1f2d3a",
+    "accent": "#1d6a8c"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/docs/themes/opentodo-theme.schema.json",
+  "opentodoTheme": 1,
+  "id": "dune",
+  "name": "Dune",
+  "author": "OpenTodo contributors",
+  "licence": "CC0-1.0",
+  "kind": "light",
+  "seeds": {
+    "canvas": "#f4ede1",
+    "surface": "#fbf7f0",
+    "text": "#3a2f24",
+    "accent": "#b0531f"
+  }
+}

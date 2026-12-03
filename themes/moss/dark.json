@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/docs/themes/opentodo-theme.schema.json",
+  "opentodoTheme": 1,
+  "id": "moss",
+  "name": "Moss",
+  "author": "OpenTodo contributors",
+  "licence": "CC0-1.0",
+  "kind": "dark",
+  "seeds": {
+    "canvas": "#161a14",
+    "surface": "#1d221a",
+    "text": "#dfe3d4",
+    "accent": "#9cc36b"
+  }
+}

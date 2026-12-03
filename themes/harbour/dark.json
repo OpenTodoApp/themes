@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/docs/themes/opentodo-theme.schema.json",
+  "opentodoTheme": 1,
+  "id": "harbour-dark",
+  "name": "Harbour Dark",
+  "author": "OpenTodo contributors",
+  "licence": "CC0-1.0",
+  "kind": "dark",
+  "seeds": {
+    "canvas": "#0f1a23",
+    "surface": "#15232f",
+    "text": "#d9e4ec",
+    "accent": "#5fb3d6"
+  }
+}
