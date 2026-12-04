@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/docs/themes/opentodo-theme.schema.json",
+  "opentodoTheme": 1,
+  "id": "neon-coast-dark",
+  "name": "Neon Coast Dark",
+  "author": "peteHoff",
+  "licence": "MIT",
+  "kind": "dark",
+  "seeds": {
+    "canvas": "#150f2b",
+    "surface": "#231a42",
+    "text": "#fff1f6",
+    "accent": "#ff6fb5",
+    "success": "#4fe3c1",
+    "warning": "#ffc15e",
+    "danger": "#ff7b72",
+    "info": "#5ad1ff"
+  },
+  "tokens": {
+    "sidebar": "#0e0a1f"
+  },
+  "shape": {
+    "radius": {
+      "chip": 10,
+      "control": 8,
+      "card": 12,
+      "surface": 14,
+      "popover": 10
+    }
+  },
+  "type": {
+    "family": "system",
+    "list": 15
+  }
+}
