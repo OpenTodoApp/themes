@@ -1,0 +1,35 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/docs/themes/opentodo-theme.schema.json",
+  "opentodoTheme": 1,
+  "id": "neon-coast-light",
+  "name": "Neon Coast Light",
+  "author": "peteHoff",
+  "licence": "MIT",
+  "kind": "light",
+  "seeds": {
+    "canvas": "#fff3ee",
+    "surface": "#ffffff",
+    "text": "#2a1a3d",
+    "accent": "#b8156a",
+    "success": "#00705f",
+    "warning": "#8f5300",
+    "danger": "#c42b30",
+    "info": "#006a94"
+  },
+  "tokens": {
+    "sidebar": "#ffe6ee"
+  },
+  "shape": {
+    "radius": {
+      "chip": 10,
+      "control": 8,
+      "card": 12,
+      "surface": 14,
+      "popover": 10
+    }
+  },
+  "type": {
+    "family": "system",
+    "list": 15
+  }
+}

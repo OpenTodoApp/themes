@@ -1,0 +1,41 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/docs/themes/opentodo-theme.schema.json",
+  "opentodoTheme": 1,
+  "id": "sunset-heist",
+  "name": "Sunset Heist",
+  "author": "peteHoff",
+  "licence": "MIT",
+  "kind": "dark",
+  "seeds": {
+    "canvas": "#101312",
+    "surface": "#1b201e",
+    "text": "#f2f1ea",
+    "accent": "#7ccf6b",
+    "success": "#7ccf6b",
+    "warning": "#f4b942",
+    "danger": "#ff6b5e",
+    "info": "#68b8e8"
+  },
+  "tokens": {
+    "sidebar": "#090b0a",
+    "p1": "#ff6b5e",
+    "p2": "#f59a45",
+    "p3": "#68b8e8",
+    "p4": "#7ccf6b",
+    "highlight": "#f4b942",
+    "highlight-text": "#101312"
+  },
+  "shape": {
+    "radius": {
+      "chip": 2,
+      "control": 2,
+      "card": 3,
+      "surface": 4,
+      "popover": 3
+    }
+  },
+  "type": {
+    "family": "system",
+    "list": 15
+  }
+}
