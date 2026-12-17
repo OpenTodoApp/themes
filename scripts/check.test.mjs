@@ -25,7 +25,9 @@ const meta = { 'meta.json': { added: TODAY } }
 const messages = async (root) => (await checkLibrary(root, kit, TODAY)).map((p) => `${p.file}: ${p.message}`)
 
 test('this repository passes', async () => {
-  assert.deepEqual(await messages(path.resolve(import.meta.dirname, '..')), [])
+  // The real date, not TODAY: themes are added after this test was written.
+  const problems = await checkLibrary(path.resolve(import.meta.dirname, '..'), kit)
+  assert.deepEqual(problems.map((p) => `${p.file}: ${p.message}`), [])
 })
 
 test('a light and dark pair and a single theme pass', async () => {
