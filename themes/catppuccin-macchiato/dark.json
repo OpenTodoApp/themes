@@ -1,0 +1,47 @@
+{
+  "$schema": "https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/docs/themes/opentodo-theme.schema.json",
+  "opentodoTheme": 1,
+  "id": "catppuccin-macchiato",
+  "name": "Catppuccin Macchiato",
+  "author": "Catppuccin",
+  "licence": "MIT",
+  "source": "https://github.com/catppuccin/catppuccin",
+  "kind": "dark",
+  "seeds": {
+    "canvas": "#1e2030",
+    "surface": "#24273a",
+    "text": "#cad3f5",
+    "accent": "#c6a0f6",
+    "success": "#a6da95",
+    "warning": "#eed49f",
+    "danger": "#ed8796",
+    "info": "#8aadf4"
+  },
+  "tokens": {
+    "muted": "oklch(0.8063 0.0441 273.53)",
+    "faint": "oklch(0.7222 0.0415 273.73)",
+    "raised": "#363a4f",
+    "selected": "#494d64",
+    "accent-text": "#c6a0f6",
+    "hue-red": "#ed8796",
+    "hue-orange": "#f5a97f",
+    "hue-yellow": "#eed49f",
+    "hue-lime": "oklch(0.8105 0.1259 128.85)",
+    "hue-green": "#a6da95",
+    "hue-teal": "#8bd5ca",
+    "hue-cyan": "#91d7e3",
+    "hue-blue": "#8aadf4",
+    "hue-indigo": "#b7bdf8",
+    "hue-violet": "#c6a0f6",
+    "hue-pink": "#f5bde6",
+    "hue-slate": "#939ab7"
+  },
+  "bar": "#1e2030",
+  "notes": {
+    "adapted": {
+      "muted": "#a5adcb",
+      "faint": "#8087a2"
+    },
+    "text": "Catppuccin Macchiato by Catppuccin, mapped onto OpenTodo's tokens the same way as the built-in Catppuccin Mocha theme. Label colours not in the palette (lime) use OpenTodo's hue at the palette's lightness and chroma. Some colours were adapted for contrast: their published values are under adapted."
+  }
+}
